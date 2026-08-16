@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --editorial-bg: #f5f5f7;
+    --editorial-text: #1d1d1f;
+    --editorial-muted: #86868b;
+    --editorial-accent: #0071e3;
+    --editorial-accent-hover: #0077ed;
+    --editorial-card: #ffffff;
+    --editorial-border: #e5e5ea;
+  }
+
+  body {
+    background-color: var(--editorial-bg);
+    color: var(--editorial-text);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    letter-spacing: -0.011em;
+  }
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.16);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.28);
+}
+
+/* Apple-style editorial glass effect */
+.apple-glass {
+  background-color: rgba(245, 245, 247, 0.82);
+  backdrop-filter: saturate(180%) blur(20px);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+}
+
+.apple-glass-dark {
+  background-color: rgba(22, 22, 23, 0.82);
+  backdrop-filter: saturate(180%) blur(20px);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+}
+
+/* Subtle elevation and shadow */
+.editorial-shadow {
+  box-shadow: 0 4px 24px 0 rgba(0, 0, 0, 0.04), 0 1px 2px 0 rgba(0, 0, 0, 0.02);
+}
+
+.editorial-shadow-hover {
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.editorial-shadow-hover:hover {
+  box-shadow: 0 14px 40px -10px rgba(0, 0, 0, 0.08), 0 2px 6px 0 rgba(0, 0, 0, 0.04);
+  transform: translateY(-2px);
+}
+
+.editorial-link {
+  color: #0071e3;
+  transition: color 0.15s ease;
+}
+.editorial-link:hover {
+  color: #0077ed;
+  text-decoration: underline;
+}
+

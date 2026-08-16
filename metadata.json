@@ -1,0 +1,6 @@
+{
+  "name": "Aura Electronics",
+  "description": "An Apple-inspired flagship e-commerce experience for headphones, air buds, ergonomic mice, mechanical keyboards, digital watches, and modern electronic gadgets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
